@@ -1,0 +1,293 @@
+
+.containerRegistre{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    flex-direction: row;
+}
+
+.ctn-logo-SigIn {
+    display: none;
+}
+
+.ctnVisualizacaoSignIn {
+    width: 50%;
+    height: 100%;
+    background-color: var(--white);
+}
+
+.ctnFormSigIn {
+    width: 50%;
+    height: 100%;
+    background-color: rgb(229 231 235);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Form-Sign-in {
+    width: 480px;
+    height: 550px;
+    background-color: #fff;
+    border-radius: 14px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+.Form-Sign-in-header {
+    /*border: 1px solid red;*/
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.h2-sign-in {
+    color: var(--primaryLight);
+    font-size: 1.6rem;
+    margin-left: 10px;
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+.p-sign-in {
+    color: var(--subColorDarkGray);
+    font-size: 0.9rem;
+    margin-left: 10px;
+}
+
+.ctn-input{
+    width: 100%;
+    /*border: 1px solid blue;*/
+    height: 150px;
+    padding: 10px;
+}
+
+.input-email{
+    display: flex;
+    font-size: 15px;
+    margin-bottom: 18px;
+    margin-left: 10px;
+    width: 95%;
+    height: 45px;
+    background-color: #f5f5f9;
+    border: 2px solid #f5f5f9;
+    border-radius: 18px;
+    align-items: center;
+    position: relative;
+    margin-top: 10px
+}
+
+#user-icon{
+    font-size: 1.2rem;
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #808080;
+}
+
+#vision-icon{
+    font-size: 1.3rem;
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #808080;
+}
+
+#searchText-input {
+    background-color: #f5f5f9;
+    border: none;
+    color: var(--primaryLight);
+    padding-left: 40px;
+    width: 100%;
+    height: 100%;
+    border-radius: 18px;
+}
+
+#searchText-input-password {
+    background-color: #f5f5f9;
+    border: none;
+    color: var(--primaryLight);
+    padding-left: 40px;
+    width: 100%;
+    height: 100%;
+    border-radius: 18px;
+}
+
+.ctn-input-check {
+    width: 100%;
+    /*border: 1px solid blue;*/
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#check-termos-input {
+    width: 40px;
+    height: 40px;
+    color: var(--blue);
+    margin-left: 5px;
+}
+
+.ctn-input-check p {
+    color: var(--black);
+    font-size: 15px;
+    margin-left: 10px;
+}
+
+.ctn-button-signIn {
+    width: 100%;
+    height: 90px;
+    /*border: 1px solid blue;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-SignIn {
+    width: 85%;
+    height: 45px;
+    border-radius: 16px;
+    background-color: var(--blue);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.ctn-link-SignUp {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    /*border: 1px solid blue;*/
+    align-items: center;
+    justify-content: flex-end;
+    flex-direction: row;
+}
+
+.ctn-link-SignUp p{
+    font-size: 15px;
+    color: var(--primaryLight);
+}
+
+.ctn-link-SignUp span{
+    color: var(--blue);
+    font-size: 15px;
+    text-decoration: underline;
+    margin-right: 20px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.ctn-google-signIn {
+    width: 100%;
+    height: 80px;
+    /*border: 1px solid blue;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-google-sigIn {
+    width: 80%;
+    height: 50px;
+    border-radius: 16px;
+    border: 1px solid var(--primaryLight);
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    cursor: pointer;
+}
+
+#google-signIn-input {
+    font-size: 1.7rem;
+    color: var(--primaryLight);
+    margin-right: 10px;
+}
+
+.btn-google-sigIn p{
+    color: var(--primaryLight);
+    font-size: 16px;
+}
+
+/* ------------------------------------------------------------------------ */
+
+@media (max-width : 1000px) {
+    .ctnVisualizacaoSignIn {
+        display: none;
+    }
+
+    .ctnFormSigIn{
+        width: 100%;
+    }
+
+    .Form-Sign-in {
+        width: 550px;
+        height: 695px;
+    }
+
+    .Form-Sign-in-header {
+        height: 115px;
+    }
+
+    .ctn-logo-SigIn {
+        width: 100%;
+        height: 120px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .art-logo {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+
+@media (max-width : 550px) {
+    .ctnVisualizacaoSignIn {
+        display: none;
+    }
+
+    .ctnFormSigIn{
+        width: 100%;
+    }
+
+    .Form-Sign-in {
+        width: 390px;
+        height: 690px;
+    }
+
+    .Form-Sign-in-header {
+        height: 110px;
+    }
+
+    .ctn-logo-SigIn {
+        width: 100%;
+        height: 115px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .art-logo {
+        width: 120px;
+        height: 110px;
+    }
+}
+
+

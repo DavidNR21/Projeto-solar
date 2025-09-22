@@ -1,0 +1,117 @@
+
+
+.container-drawer {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 270px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: flex-start;
+    /*border: 1px solid blue;*/
+    background-color: #fff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.ctn-header-Drawer {
+    width: 100%;
+    height: 65px;
+    /*border: 1px solid blue;*/
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.img-drawer-logo {
+    margin-left: 10px;
+    width: 60px;
+    height: 60px;
+}
+
+.ctn-header-Drawer h3 {
+    margin-left: 10px;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.ctn-list-vt-drawer {
+    width: 100%;
+    height: calc(100% - 60px);
+    display: flex;
+    flex-direction: column;
+    /*border: 1px solid yellow;*/
+}
+
+.ctn-options-drawer {
+    width: 100%;
+    margin-top: 10px;
+    /*border: 1px solid gray;*/
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    height: 60%;
+    gap: 20px;
+}
+
+.options-drawer-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    height: 70px;
+    /*border: 1px solid #50125d;*/
+    padding: 10px;
+    cursor: pointer;
+}
+
+#icon-home {
+    margin-left: 15px;
+    color: var(--subColorLight);
+    font-size: 1.3rem;
+}
+
+.options-drawer-item p {
+    margin-left: 25px;
+    color: var(--subColorLight);
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.ctn-option-itens-configs {
+    width: 100%;
+    height: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.img-drawer-perfil {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 100%;
+    margin-left: 5px;
+}
+
+
+.options-drawer-item:hover{
+    background-color: var(--back2);
+}
+
+.options-drawer-item i, 
+.options-drawer-item p {
+    transition: transform 0.2s ease-in-out;
+}
+
+.options-drawer-item:hover i,
+.options-drawer-item:hover p {
+    transform: translateX(5px); /* Move o ícone e o texto 5px para a direita */
+}
+

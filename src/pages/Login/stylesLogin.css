@@ -1,0 +1,15 @@
+
+.ctn-input-resetPassord {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    height: 50px;
+    /*border: 1px solid red;*/
+}
+
+.ctn-input-resetPassord p {
+    margin-right: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}

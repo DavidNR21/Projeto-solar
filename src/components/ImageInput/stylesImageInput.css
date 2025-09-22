@@ -1,0 +1,24 @@
+
+.image-input-container {
+  margin-left: 20px;
+  display: flex;
+  flex-direction: column; /* Alinha os elementos verticalmente */
+  align-items: center; /* Centraliza horizontalmente */
+}
+  
+.image-input {
+  border: 2px dashed #ccc;
+  padding: 20px;
+  cursor: pointer;
+  display: flex; /* Para alinhar ícone e texto */
+  align-items: center; /* Centraliza verticalmente */
+  border-radius: 8px; /* Borda arredondada */
+}
+  
+.icon-container {
+  margin-right: 10px;
+}
+  
+.image-input-text {
+  color: #777;
+}

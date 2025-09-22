@@ -1,0 +1,151 @@
+
+.container-item-post-card {
+    width: 600px;
+    /*min-height: 550px;*/
+    display: flex;
+    background-color: #fff;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+
+.ctn-header-card {
+    width: 100%;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+
+.ctn-perfil-username {
+    width: 50%;
+    height: 65px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /*border: 1px solid blue;*/
+    gap: 10px;
+}
+
+.img-perfil-post {
+    width: 55px;
+    height: 55px;
+    border-radius: 100%;
+    object-fit: cover;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.ctn-perfil-username p {
+    font-size: .9rem;
+    font-weight: 500;
+    color: var(--primaryLight);
+}
+
+.ctn-options-post {
+    width: 50%;
+    height: 65px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    /*border: 1px solid purple;*/
+}
+
+#dots-horizontal {
+    color: var(--primaryLight);
+    font-size: 1.9rem;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+#dots-horizontal:hover {
+    font-size: 2rem;
+}
+
+/* body post */
+
+.ctn-main-content-post-text {
+    width: 100%;
+    padding: 10px;
+    /*border: 1px solid red;*/
+}
+
+.ctn-main-content-post-text p{
+    font-size: .9rem;
+    font-weight: 400;
+}
+
+.ctn-display-media-post {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 400px; /* maxima altura */
+    /*border: 1px solid blue;*/
+    overflow: hidden;
+    position: relative;
+}
+
+.ctn-user-interacoes-options {
+    width: 100%;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #808080;
+}
+
+.ctn-icons-interacao {
+    width: 120px;
+    height: 50px;
+    /*border: 1px solid blue;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 10px;
+}
+
+#user-interacoes-options-icons {
+    font-size: 1.6rem;
+    cursor: pointer;
+    color: inherit; 
+    transition: color 0.6s ease;
+}
+
+#user-interacoes-options-icons-liked {
+    font-size: 1.6rem;
+    color: transparent;
+    cursor: pointer;
+    background-image: linear-gradient(to right, red 0%, red 0%, transparent 100%);
+    background-clip: text;
+    -webkit-background-clip: text; 
+    transition: background-position 0.5s ease;
+}
+
+#user-interacoes-options-icons-liked.active {
+    background-position: 100% 0;
+}
+
+/* Para o icon de salvar */
+#user-interacoes-options-icons-saved {
+    font-size: 1.6rem;
+    color: transparent;
+    cursor: pointer;
+    background-image: linear-gradient(to right, var(--blue) 0%, var(--blue) 0%, transparent 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    transition: background-position 0.5s ease;
+}
+
+#user-interacoes-options-icons-saved.active {
+    background-position: 100% 0;
+}
+
+.ctn-icons-interacao span {
+    color: var(--primaryLight);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
