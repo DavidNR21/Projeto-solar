@@ -1,7 +1,7 @@
 import { createClient } from "@supabase/supabase-js"
 
 // Create a single supabase client for interacting with your database
-export const supabase = createClient('https://uusetgieqbamxeebxtnw.supabase.co', 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InV1c2V0Z2llcWJhbXhlZWJ4dG53Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Mzg0MzQyODcsImV4cCI6MjA1NDAxMDI4N30.x0ImyR2urSwPbaOR3wENZYMTIQTcLXkOiyaMyLpaMHs')
+export const supabase = createClient('https://uusetgieqbamxeebxtnw.supabase.co', '')
 
 
 export async function signUpWithEmail(email : string, senha : string) {
