@@ -8,4 +8,5 @@ export const mockLayout = {
     secondaryColor : "",
     buttonColor : "",
     backgroundImage : "",
+    darkColor: ""
 }
